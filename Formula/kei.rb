@@ -1,26 +1,26 @@
 class Kei < Formula
   desc "Photo sync engine - compact, efficient, reliable"
   homepage "https://github.com/rhoopr/kei"
-  version "0.30.0"
+  version "0.30.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rhoopr/kei/releases/download/v0.30.0/kei-macos-aarch64.tar.gz"
-      sha256 "d0dcdc7d3bea8fb3cbfb799fedb0bb18eb1f76ae9e6836e2280037d2c3501efa"
+      url "https://github.com/rhoopr/kei/releases/download/v0.30.1/kei-macos-aarch64.tar.gz"
+      sha256 "40eefff56e3722e06643fd607457941b5b26f478c9339c49b6467db270e95bac"
     else
-      url "https://github.com/rhoopr/kei/releases/download/v0.30.0/kei-macos-x86_64.tar.gz"
-      sha256 "c5a21d958f081f400b8b566be4d2482f054840c8ae9005211210ccbdeadd8b4a"
+      url "https://github.com/rhoopr/kei/releases/download/v0.30.1/kei-macos-x86_64.tar.gz"
+      sha256 "615abc5a7de0020b01027bd283314ff3debfc1a5afa1f63a352845840f8730e3"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rhoopr/kei/releases/download/v0.30.0/kei-linux-aarch64.tar.gz"
-      sha256 "36dab9bf1adc593872ea48406b5cbffdeda8bf372d9ee9910e3d1cade3d74bb4"
+      url "https://github.com/rhoopr/kei/releases/download/v0.30.1/kei-linux-aarch64.tar.gz"
+      sha256 "f8c054e648ba61cb60ef0baa50d12adcffde870ed0d8e6dd64edf8b2dcc7cda4"
     else
-      url "https://github.com/rhoopr/kei/releases/download/v0.30.0/kei-linux-x86_64.tar.gz"
-      sha256 "8c80fbb75044b19f1503c732c342431728a9b95183b7dc386503f8d9701a0f07"
+      url "https://github.com/rhoopr/kei/releases/download/v0.30.1/kei-linux-x86_64.tar.gz"
+      sha256 "3f543ce20ea84425fa9b127c3c230893f55af9db0d3610e48d45c61ae6b4a81c"
     end
   end
 
